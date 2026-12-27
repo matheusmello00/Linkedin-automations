@@ -35,6 +35,15 @@ hours, draft brief human replies that answer the point and ask back when it
 opens the thread, approve in batch, post, and register each engager for the
 warm list. After post day, the post folds into the daily triage.
 
+## Thread sweep and author replies
+
+- On post day, sweep the whole comment thread in one pass, filter out
+  low-value comments, and draft the rest as one approval batch. Mind
+  LinkedIn's two-level thread flattening: a reply to a reply still lands
+  under the top-level comment.
+- The same sweep watches threads where you commented elsewhere: if that
+  author replied, draft the follow-up inside the 6-24 hour window.
+
 ## Gates and stop rules
 
 - No auto-replies, ever. Approval is per batch, texts exact.

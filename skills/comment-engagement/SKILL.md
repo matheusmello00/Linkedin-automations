@@ -20,6 +20,18 @@ Visibility comes from saying something worth reading under other people's posts,
 4. **Approve the exact text.** Show post link, author, and draft comment together. Post only what was approved.
 5. **Register.** Record post, author, date, and comment text, so the same post is never commented twice and relationships can be reviewed over time.
 
+## Thread follow-up
+
+A comment is the start of a thread, not the end of a task. When the post's
+author replies, that reply is the warmest signal the network sends.
+
+1. **Watch your threads.** In the daily sweep, check whether authors
+   replied to your comments in the last day.
+2. **Follow up in the window.** Draft a brief reply within roughly 6-24
+   hours of the author's answer, same human length, same exact-text gate.
+3. **Register the exchange.** Author, post, both texts, dates. A real
+   exchange feeds the warm list with evidence, not vibes.
+
 ## Hard rules
 
 - Never auto-like, auto-comment, or run engagement loops.

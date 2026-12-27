@@ -26,6 +26,21 @@ facts and real experience, published only after approval of the exact text.
 4. Present post and comments together for approval of the exact texts.
 5. Publish only what was approved, then register URLs and report.
 
+## Voice loop and story bank
+
+- **Story bank first.** A structured interview fills a private story bank:
+  roles, receipts with real numbers, turning points, scars, positions worth
+  defending. Story mining reads it instead of asking mid-draft. Template in
+  `templates/story-bank.example.md`.
+- **Rubric, gold, judge, learn.** The post-writer voice loop runs every
+  week: judge against the rubric before approval, save the published post
+  to gold, propose rubric rules from the author's edits, never write a rule
+  without an explicit yes. Template in `templates/voice-rubric.example.md`.
+- **Hook extraction for curation.** When studying reference profiles,
+  reverse-engineer the hook of a post that worked into a blank template,
+  then fill it with your own topic and evidence. Borrow the shape, never
+  the words.
+
 ## Gates and stop rules
 
 - Never invent metrics, users, revenue, or testimonials.

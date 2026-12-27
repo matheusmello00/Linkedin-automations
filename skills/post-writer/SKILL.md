@@ -21,6 +21,27 @@ A post is a claim about real work. This skill drafts it from evidence, keeps it 
 5. **Approval gate.** Show the exact final text. Publish only after the author approves that exact text; any edit after approval goes back for a new approval.
 6. **Register.** Record date, final text, and post URL after publishing, so performance can be reviewed against what was actually said.
 
+## Voice loop: rubric, gold, judge, learn
+
+Drafts get better when the author's corrections become rules instead of
+being re-taught every week.
+
+- **Rubric.** A private file lists the author's voice rules, each with
+  severity (severe blocks shipping, mild is worth fixing), origin (an edit,
+  a complaint, an analysis of hand-written posts), and date. No rule enters
+  without the author's explicit yes; proposals show their evidence and keep
+  observation separate from guess.
+- **Gold.** Approved posts are saved as examples, newest twenty active.
+  The version actually published replaces the approved draft.
+- **Judge.** Before approval, check the draft against the rubric and the
+  gold examples, ideally in a clean context: issues by severity, top fixes.
+  At most three revise-and-judge rounds, then it goes to the author with
+  what is still open.
+- **Learn from edits.** Compare draft and published text, propose dated
+  rubric amendments, write only what the author approves.
+- **Grounding.** Where the author's opinion is missing, mark `[MY TAKE]`
+  instead of inventing one. Quotes stay word for word.
+
 ## Hard rules
 
 - Never invent metrics, users, revenue, or testimonials.
