@@ -4,7 +4,7 @@
 
 <img src="assets/banner-es.svg" alt="Automatizaciones LinkedIn — Matheus Mello" width="100%">
 
-*Ocho skills de LinkedIn para agentes de IA que preparan todo y no envían nada por su cuenta: publicaciones, conexiones, mensajes, cumpleaños y ocasiones, comentarios, monitorización de ofertas y auditoría de perfil, cada una con aprobación humana, registro y reglas claras de parada.*
+*Nueve automatizaciones de LinkedIn con skills integradas para agentes de IA que preparan todo y no envían nada por su cuenta: publicaciones, conexiones, mensajes, cumpleaños y ocasiones, comentarios, monitorización de ofertas y auditoría de perfil, cada una con aprobación humana, registro y reglas claras de parada.*
 
 <a href="https://www.linkedin.com/in/matheusmello00/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:m.mello00@outlook.com"><img src="https://img.shields.io/badge/Email-Say%20hello-6D1A36?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
@@ -43,6 +43,9 @@ dry-run ([START_HERE.md](START_HERE.md)).
 | [`job-monitor`](automations/job-monitor/README.md) | Ofertas y publicaciones de contratación contra tus criterios, cada enlace verificado, solo informe | Diaria/semanal |
 | [`weekly-content`](automations/weekly-content/README.md) | Una publicación breve + comentarios de sustancia, aprobación del texto exacto | Semanal |
 | [`profile-audit`](automations/profile-audit/README.md) | Perfil contra tu CV, un paquete de aprobación, verificado tras recargar | Mensual |
+| [`inbox-triage`](automations/inbox-triage/README.md) | DMs y respuestas clasificadas, redactadas, aprobadas, registradas | Diaria |
+| [`post-analytics`](automations/post-analytics/README.md) | Autopsia semanal de publicaciones, interacciones nombradas, próximo brief con datos | Semanal |
+| [`signal-warm-list`](automations/signal-warm-list/README.md) | Visitas al perfil, interacción y cambios de puesto en lista cálida verificada | 2x por semana |
 
 ## 🔌 Se ejecuta en tu agente
 

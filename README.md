@@ -4,7 +4,7 @@
 
 <img src="assets/banner-en.svg" alt="LinkedIn Automations — Matheus Mello" width="100%">
 
-*Eight LinkedIn skills for AI agents that prepare everything and send nothing on their own: posts, connections, messages, occasion greetings, comments, job monitoring, and profile audits, each with human approval gates, a register, and clean stop rules.*
+*Nine LinkedIn automations with embedded skills for AI agents that prepare everything and send nothing on their own: posts, connections, messages, occasion greetings, comments, job monitoring, and profile audits, each with human approval gates, a register, and clean stop rules.*
 
 <a href="https://www.linkedin.com/in/matheusmello00/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:m.mello00@outlook.com"><img src="https://img.shields.io/badge/Email-Say%20hello-6D1A36?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
@@ -43,6 +43,9 @@ register, approval gate, and stop rules. Start with one, dry-run first
 | [`job-monitor`](automations/job-monitor/README.md) | Listings and hiring posts vs your criteria, every link verified, report only | Daily/weekly |
 | [`weekly-content`](automations/weekly-content/README.md) | One lean post + substantive comments, exact-text approval | Weekly |
 | [`profile-audit`](automations/profile-audit/README.md) | Profile vs your CV, one approval package, verified after reload | Monthly |
+| [`inbox-triage`](automations/inbox-triage/README.md) | DMs and comment replies classified, drafted, approved, registered | Daily |
+| [`post-analytics`](automations/post-analytics/README.md) | Weekly post autopsy, engagers named, next brief from data | Weekly |
+| [`signal-warm-list`](automations/signal-warm-list/README.md) | Profile views, engagement, role changes into a verified warm list | Twice a week |
 
 ## 🔌 Runs on your agent
 

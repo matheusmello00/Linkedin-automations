@@ -4,7 +4,7 @@
 
 <img src="assets/banner.svg" alt="Automações LinkedIn — Matheus Mello" width="100%">
 
-*Oito skills de LinkedIn para agentes de IA que preparam tudo e não enviam nada sozinhas: posts, conexões, mensagens, aniversários e ocasiões, comentários, monitorização de vagas e auditoria de perfil, cada uma com aprovação humana, registo e regras claras de paragem.*
+*Nove automações de LinkedIn com skills embutidas para agentes de IA que preparam tudo e não enviam nada sozinhas: posts, conexões, mensagens, aniversários e ocasiões, comentários, monitorização de vagas e auditoria de perfil, cada uma com aprovação humana, registo e regras claras de paragem.*
 
 <a href="https://www.linkedin.com/in/matheusmello00/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:m.mello00@outlook.com"><img src="https://img.shields.io/badge/Email-Say%20hello-6D1A36?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
@@ -43,6 +43,9 @@ dry-run primeiro ([START_HERE.md](START_HERE.md)).
 | [`job-monitor`](automations/job-monitor/README.md) | Vagas e posts de contratação contra os seus critérios, cada link verificado, só relatório | Diária/semanal |
 | [`weekly-content`](automations/weekly-content/README.md) | Um post enxuto + comentários de substância, aprovação do texto exato | Semanal |
 | [`profile-audit`](automations/profile-audit/README.md) | Perfil contra o seu CV, um pacote de aprovação, verificado após reload | Mensal |
+| [`inbox-triage`](automations/inbox-triage/README.md) | DMs e respostas classificadas, rascunhadas, aprovadas, registadas | Diária |
+| [`post-analytics`](automations/post-analytics/README.md) | Autópsia semanal de posts, engajadores nomeados, próximo brief com dados | Semanal |
+| [`signal-warm-list`](automations/signal-warm-list/README.md) | Visitas ao perfil, engajamento e mudanças de cargo em lista quente verificada | 2x por semana |
 
 ## 🔌 Corre no seu agente
 
