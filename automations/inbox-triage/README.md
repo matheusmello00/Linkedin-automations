@@ -1,6 +1,6 @@
 # Automation: Inbox Triage
 
-DMs and comment replies triaged daily: classified, drafted, approved, sent,
+DMs, comment replies, and comments on your own posts triaged daily: classified, drafted, approved, sent,
 and registered, so no conversation hangs unanswered and nothing is
 auto-replied.
 
@@ -27,6 +27,13 @@ auto-replied.
 4. Present the list with exact drafts for one approval. Send only what was
    approved, confirm each in the thread, then register.
 5. Report: replied, parked with reason, closed, and what still waits on you.
+
+## Own-post comments
+
+On post day, sweep your post's comments in short windows during the first
+hours, draft brief human replies that answer the point and ask back when it
+opens the thread, approve in batch, post, and register each engager for the
+warm list. After post day, the post folds into the daily triage.
 
 ## Gates and stop rules
 

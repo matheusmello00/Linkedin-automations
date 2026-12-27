@@ -1,6 +1,6 @@
 ---
 name: inbox-triage
-description: 'Triages LinkedIn DMs and comment replies: classifies each conversation, drafts replies for approval, and registers state so nothing hangs unanswered.'
+description: 'Triages LinkedIn DMs, comment replies, and comments on the user''s own posts: classifies each conversation, drafts replies for approval, and registers state so nothing hangs unanswered.'
 when_to_use: 'When the user wants their LinkedIn inbox and comment replies kept answered without living in the app.'
 metadata:
   author: Matheus Mello
@@ -29,6 +29,21 @@ without approval.
 5. **Register state.** `open → drafted → replied / parked / closed`, with
    date. A conversation is never marked replied before the send is confirmed
    in the thread.
+
+## Comments on your own posts
+
+Your own post's comment section is a separate queue with its own clock:
+early replies keep the conversation, and the distribution, alive.
+
+1. **Sweep in short windows on post day.** Check for new comments a few
+   times in the first hours, then fold the post into the daily triage.
+2. **Reply like a person, briefly.** One or two sentences, answer the point,
+   ask a question back when it genuinely opens the thread. Never "thanks
+   for commenting" on loop, never a pitch in your own comments.
+3. **Same gate.** Drafts are approved exact-text, in batch, before posting.
+   A fast approved reply beats an instant automatic one.
+4. **Register per comment.** Commenter, post, reply text, date, so engagers
+   feed the warm list with evidence and nobody is answered twice.
 
 ## Guardrails
 
