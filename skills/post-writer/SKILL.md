@@ -1,0 +1,28 @@
+---
+name: post-writer
+description: 'Drafts lean LinkedIn posts from verified facts only, in the author''s own voice, and publishes nothing without approval of the exact final text. Use for product launches, lessons learned, and professional updates. Does not invent metrics, results, or quotes.'
+when_to_use: 'When the user wants a LinkedIn post drafted, shortened, or critiqued before publishing.'
+metadata:
+  author: Matheus Mello
+  version: '0.1.0'
+tags: [linkedin, content, posts]
+---
+
+# LinkedIn Post Writer
+
+A post is a claim about real work. This skill drafts it from evidence, keeps it lean, and stops at the publish button until the author approves the exact text.
+
+## Workflow
+
+1. **Collect facts first.** What shipped, changed, or was learned, with a source the author can point to (live product, document, dated event). A fact without a source is labelled unverified or cut.
+2. **Critique before drafting.** If the angle is weak, generic, or longer than the idea deserves, say so and propose the stronger angle first. Bring the best version, not a menu of mediocre ones.
+3. **Draft lean.** Default 70–110 words for a product or update post; longer only when the story earns it. One idea per post. Concrete nouns over adjectives. No engagement bait, no fake-candid openers, no em-dash chains.
+4. **Match the author's voice.** Short, direct sentences. First person only for things the author actually did. Hashtags: at most three, only when they help discovery.
+5. **Approval gate.** Show the exact final text. Publish only after the author approves that exact text; any edit after approval goes back for a new approval.
+6. **Register.** Record date, final text, and post URL after publishing, so performance can be reviewed against what was actually said.
+
+## Hard rules
+
+- Never invent metrics, users, revenue, or testimonials.
+- Never publish, schedule, or edit a live post without exact-text approval.
+- If a claim cannot be verified, the draft says less, not more.

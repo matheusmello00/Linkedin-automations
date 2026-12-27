@@ -1,0 +1,7 @@
+# Registers and personal data never enter the repo
+registers/
+*.local.md
+.env
+config.yaml
+messages.md
+register.csv

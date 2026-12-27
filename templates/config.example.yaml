@@ -1,0 +1,17 @@
+# Copy to config.yaml and fill in during setup. Never commit your real config
+# or register to a public repo.
+automation: network-growth
+cadence: weekly
+batch_size: 20            # well under platform invite limits
+daily_send_cap: 10
+target:
+  roles: [Your target role, Title variant]   # you provide: job type you want
+  geography: [Your city, Remote]              # you provide: where you want to work
+  exclusions: []
+approval:
+  whole_list_before_send: true
+  exact_text_before_publish: true
+stop_on: [restriction, checkpoint, invite_limit, sign_out, load_failure]
+messages: messages.md        # your approved texts, from templates/messages.example.md
+register: register.csv
+report: summary in chat after every run, including what was NOT done
