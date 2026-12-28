@@ -28,6 +28,14 @@ loop: measure, name who engaged, and turn both into next week's brief.
 5. **Register.** Post, date, metrics, engagers, verdict. The register is
    what makes next month's review smarter than this week's.
 
+## Rank by rate and multiple, not impressions
+
+Absolute impressions flatter big accounts and punish small ones. Rank posts
+by engagement rate and by reach multiple over the account's own median: a
+post at five times the median is the signal, whatever the raw number. The
+same lens applies when curating reference profiles: study their outliers,
+not their averages.
+
 ## Guardrails
 
 - No invented metrics, no screenshot math, no comparing against other

@@ -20,6 +20,14 @@ The profile is a public claim about a career. This skill checks it against evide
 4. **Apply only the approved scope.** Dates, titles, and locations change only if the package said so. Nothing else is touched "while we are here".
 5. **Verify after reload.** Every applied change is re-read from the live profile and reported with its final state. A save that did not persist is reported as not done.
 
+## Scored rubric, fix-first order
+
+Score the profile against a fixed rubric out of 100, part by part:
+headline, photo and banner, about, featured, experience, skills, activity,
+and the rest the audit covers. Report the score per part, then rewrite in
+fix-first order: the part losing the most points for the least effort goes
+first. A score without an order is trivia; an order without a score is taste.
+
 ## Hard rules
 
 - Never invent experience, metrics, or skills to match a job description.

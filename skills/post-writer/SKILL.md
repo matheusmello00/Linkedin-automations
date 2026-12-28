@@ -42,6 +42,23 @@ being re-taught every week.
 - **Grounding.** Where the author's opinion is missing, mark `[MY TAKE]`
   instead of inventing one. Quotes stay word for word.
 
+## Human checks inside the judge
+
+The judge also runs five named checks, because one strong signal is enough
+for a reader to smell generated text. The weakest check weighs most.
+
+1. **Burstiness.** Sentence lengths vary. Uniform sentences read as machine.
+2. **Specificity.** Numbers, names, and concrete markers per hundred words.
+   Adjectives are not evidence.
+3. **Slop density.** Stock vocabulary and phrases, counted, with plain
+   replacements proposed.
+4. **Fingerprint.** Invisible characters, em-dash chains, curly quotes.
+   Strip invisible characters always; they survive copy-paste and no
+   keyboard makes them.
+5. **Voice.** Contractions, person, and structural tells: "not just X, but
+   Y", stacked triads, one-word rhetorical questions, hashtag walls, reflex
+   engagement bait. Flag these for a judged rewrite, never regex-mangle them.
+
 ## Hard rules
 
 - Never invent metrics, users, revenue, or testimonials.

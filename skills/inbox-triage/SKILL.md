@@ -45,6 +45,16 @@ early replies keep the conversation, and the distribution, alive.
 4. **Register per comment.** Commenter, post, reply text, date, so engagers
    feed the warm list with evidence and nobody is answered twice.
 
+## Sorting before drafting
+
+Classify first, draft second, in this order of attention:
+
+- **Own-post comments:** lead, substance, peer, support, noise. Reply in
+  that order; noise gets silence, support gets one human line at most.
+- **Inbox:** lead, recruiter, peer, ask, spam. Recruiter is its own queue
+  when a job search is live. Name the tell that gives an automated sequence
+  away, so the user learns to spot the next one.
+
 ## Guardrails
 
 - Never auto-reply. A draft waiting for approval beats a fast wrong answer.
