@@ -46,3 +46,26 @@ facts and real experience, published only after approval of the exact text.
 - Never invent metrics, users, revenue, or testimonials.
 - No auto-likes, no generic praise, no engagement loops.
 - Any edit after approval goes back for a new approval.
+
+## Top Voice quality standard
+
+The weekly cadence is the vehicle for the consistent presence LinkedIn's
+Top Voices program evaluates. The program is invite-only: editors select
+for consistent presence, content quality and originality, subject-matter
+expertise, safety, trust and professionalism, and prominence; content
+focused on promoting paid services is not considered, and the badge is
+re-evaluated twice a year.
+
+- **Territory.** Pillars are the niche. A topic outside them only enters
+  when it connects explicitly to the author's positioning. Curated formats
+  borrowed from other creators still need the author's own real input: a
+  lived case, observed data, a concrete lesson, or a grounded position.
+- **Story mining feeds the real input.** The week's story is the
+  anti-generic element of the post. With no story and no position from the
+  author, ask for the input instead of publishing generic text to hit the
+  calendar. Consistency means presence with quality, not an empty post on
+  schedule.
+- **Eval before approval.** Each draft runs the six-item Top Voice
+  checklist in the `post-writer` skill alongside the judge. The light
+  weekly review also looks at whether comments were qualified (peers
+  sharing experience), not only at volume.

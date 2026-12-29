@@ -64,3 +64,58 @@ for a reader to smell generated text. The weakest check weighs most.
 - Never invent metrics, users, revenue, or testimonials.
 - Never publish, schedule, or edit a live post without exact-text approval.
 - If a claim cannot be verified, the draft says less, not more.
+
+## Top Voice quality standard
+
+These guidelines follow the qualitative criteria of LinkedIn's Top Voices
+program and its Professional Community Policies. The program is
+invite-only: LinkedIn editors select members for consistent presence,
+content quality and originality, subject-matter expertise, safety, trust
+and professionalism, and prominence in their field. Content whose main
+focus is promoting paid services is not considered, and the badge is
+re-evaluated twice a year. Writing to this standard is how a profile
+becomes selectable over time; it adds a quality layer on top of the rules
+above, it does not replace them.
+
+### Entry rules (before drafting)
+
+- **Niche and territory.** The post clearly belongs to the author's core
+  topic of authority. Generic subjects disconnected from their positioning
+  do not get drafted.
+- **Real input, anti-generic.** Never invent opinions or write abstractly
+  from zero. Every draft anchors in at least one real element supplied by
+  the author: a lived case or behind-the-scenes detail, an observed data
+  point or result, a concrete lesson or mistake, or a grounded opinionated
+  position. When that element is missing, mark `[MY TAKE]` and ask for it
+  instead of filling the gap with generic text.
+
+### Writing
+
+- **Own voice and originality.** Direct, natural, specific. Cut corporate
+  cliches, empty one-liners, and typical AI structures such as generic
+  "5 tips" lists and artificially dramatic openers.
+- **Depth over virality.** Analysis, context, and real applicability.
+  Explain the why and the how, not only the what.
+- **Qualified conversation, no engagement bait.** Close with one specific,
+  friendly question or constructive provocation that invites peers to share
+  experience. Never ask for likes, "comment I WANT IT", or clickbait.
+- **Credibility and safety.** No misleading claims, unverified exaggeration,
+  or disrespectful tone. The post serves authority, not a sales pitch.
+
+### Pre-publish eval (runs with the judge and the human checks)
+
+Before the exact text goes to the author for approval, check all six and
+report any failure with the proposed fix:
+
+- [ ] **Niche relevance:** does it reinforce the area the author wants to
+  be recognized for?
+- [ ] **Originality:** a perspective, data point, or experience only this
+  author could tell?
+- [ ] **Substance:** would a senior practitioner learn something new or
+  reflect on something real?
+- [ ] **Authenticity:** does it sound like the author's human voice, free
+  of inflated jargon?
+- [ ] **Integrity:** free of clickbait, engagement bait, and exaggerated
+  promises?
+- [ ] **Debate potential:** does the close open space for qualified
+  comments from other professionals?

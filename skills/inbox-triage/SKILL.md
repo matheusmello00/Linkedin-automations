@@ -60,3 +60,22 @@ Classify first, draft second, in this order of attention:
 - Never auto-reply. A draft waiting for approval beats a fast wrong answer.
 - Pitches and spam are classified and left alone, never engaged to be polite.
 - One reply per thread per run; follow-ups are a new decision, not a reflex.
+
+## Top Voice quality standard
+
+Replies in your own comment threads and inbox follow the quality bar
+LinkedIn's Top Voices program rewards, in proportion to the format. The
+program is invite-only; editors weigh consistent presence, quality and
+originality, expertise, and trust, and public threads are where that trust
+is built or eroded.
+
+- **Specific substance.** Acknowledge the person's exact point and add one
+  idea of your own: a trade-off, an example, an observed metric. No generic
+  praise, no repeating the post. Without real input of your own, say less
+  rather than invent.
+- **Qualified conversation, no bait.** A question only when it genuinely
+  opens the thread or a concrete next step needs it. Never a bait question
+  to inflate comments, never a pitch disguised as a reply.
+- **Credibility and safety.** No unverified exaggeration, no disrespectful
+  tone, including toward dismissive comments: a short, firm, professional
+  close ends the exchange without lowering the level.

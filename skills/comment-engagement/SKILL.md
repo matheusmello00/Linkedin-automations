@@ -37,3 +37,21 @@ author replies, that reply is the warmest signal the network sends.
 - Never auto-like, auto-comment, or run engagement loops.
 - Never comment on a post that was not read in full.
 - Quality cap over volume cap: a few substantive comments a week beat daily noise.
+
+## Top Voice quality standard
+
+Comments and thread replies follow the same quality bar LinkedIn's Top
+Voices program rewards, in proportion to the format. The program is
+invite-only and editors weigh consistent presence, quality and originality,
+expertise, and trust; a comment section is public evidence of all four.
+
+- **Niche.** Comment where your experience is real and the topic reinforces
+  your territory of authority. Visibility alone is not a reason to comment.
+- **Specific substance.** Anchor each comment in something concrete: a lived
+  case, an observed number, a named trade-off, a grounded disagreement.
+  Generic agreement is cut at selection, not dressed up in drafting.
+- **No bait, no pitch.** No bait questions, self-promotion, or link drops.
+  A short question only when it invites real experience from the author or
+  peers.
+- **Replies.** Follow-ups acknowledge the specific point, add one idea of
+  your own, and close. Credibility and respect hold even in disagreement.

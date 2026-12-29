@@ -49,3 +49,12 @@ warm list. After post day, the post folds into the daily triage.
 - No auto-replies, ever. Approval is per batch, texts exact.
 - Pitches are classified and left alone.
 - Any platform warning or limit stops the run with an exact partial report.
+
+## Top Voice quality standard
+
+Replies drafted by this automation follow the quality bar LinkedIn's Top
+Voices program rewards, in proportion to the format: specific substance
+anchored in the other person's exact point, qualified conversation without
+engagement bait or disguised pitches, and credibility and respect in every
+public thread, including dismissive ones. The full standard lives in the
+`inbox-triage` and `post-writer` skills.
